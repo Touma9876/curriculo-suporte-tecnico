@@ -1,0 +1,151 @@
+/* ============================================================
+   ANIMAÇÕES E EFEITOS ESPECIAIS CINEMATOGRÁFICOS
+   Currículo Digital - Operador de Suporte Técnico
+============================================================ */
+
+/* Pulso de Neon / Glow */
+@keyframes neonPulse {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.4), inset 0 0 10px rgba(0, 240, 255, 0.2);
+    border-color: rgba(0, 240, 255, 0.8);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(0, 240, 255, 0.7), inset 0 0 15px rgba(0, 240, 255, 0.4);
+    border-color: rgba(0, 240, 255, 1);
+  }
+}
+
+@keyframes purplePulse {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.4);
+    border-color: rgba(139, 92, 246, 0.7);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(139, 92, 246, 0.8);
+    border-color: rgba(167, 139, 250, 1);
+  }
+}
+
+/* Radar Scan de Rede */
+@keyframes radarSweep {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Scanlines Retrô HUD */
+@keyframes scanlineAnim {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+/* Cursor de Terminal Piscante */
+@keyframes blinkCursor {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+/* Equalizador de Áudio (Barras de som ativas) */
+@keyframes audioBar {
+  0%, 100% {
+    height: 4px;
+  }
+  50% {
+    height: 18px;
+  }
+}
+
+/* Flutuação Suave de Elementos HUD */
+@keyframes floatElement {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Glitch de Texto */
+@keyframes textGlitch {
+  0% {
+    text-shadow: 2px 0 #00f0ff, -2px 0 #ff0055;
+  }
+  25% {
+    text-shadow: -2px 0 #00f0ff, 2px 0 #ff0055;
+  }
+  50% {
+    text-shadow: 2px -2px #00f0ff, -2px 2px #ff0055;
+  }
+  75% {
+    text-shadow: -1px 2px #00f0ff, 1px -2px #ff0055;
+  }
+  100% {
+    text-shadow: 2px 0 #00f0ff, -2px 0 #ff0055;
+  }
+}
+
+/* Classes Utilitárias de Animação */
+.glow-cyan {
+  animation: neonPulse 3s infinite ease-in-out;
+}
+
+.glow-purple {
+  animation: purplePulse 3.5s infinite ease-in-out;
+}
+
+.float-hud {
+  animation: floatElement 4s infinite ease-in-out;
+}
+
+.cursor-blink {
+  display: inline-block;
+  width: 8px;
+  height: 1.1em;
+  background-color: var(--accent-cyan);
+  vertical-align: middle;
+  animation: blinkCursor 0.8s infinite;
+  margin-left: 3px;
+}
+
+/* Barras do Equalizador Sonoro */
+.sound-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 20px;
+  width: 24px;
+}
+
+.sound-bars .bar {
+  width: 3px;
+  background: var(--accent-cyan);
+  border-radius: 2px;
+  height: 4px;
+}
+
+.sound-bars.active .bar:nth-child(1) {
+  animation: audioBar 0.8s infinite ease-in-out;
+}
+
+.sound-bars.active .bar:nth-child(2) {
+  animation: audioBar 0.5s infinite ease-in-out 0.15s;
+}
+
+.sound-bars.active .bar:nth-child(3) {
+  animation: audioBar 0.9s infinite ease-in-out 0.3s;
+}
+
+.sound-bars.active .bar:nth-child(4) {
+  animation: audioBar 0.6s infinite ease-in-out 0.1s;
+}

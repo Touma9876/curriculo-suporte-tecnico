@@ -1,0 +1,183 @@
+/* ============================================================
+   ESTILOS DE IMPRESSÃO (A4 / EXPORTAÇÃO PARA PDF)
+   Currículo Tradicional Limpo - Apenas Informações do Candidato
+============================================================ */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm 16mm 14mm 16mm;
+  }
+
+  html,
+  body {
+    color-scheme: light !important;
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    color: #111827 !important;
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif !important;
+    font-size: 10pt !important;
+    line-height: 1.45 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  /* Oculta absolutamente todo o conteúdo do site, exibindo apenas o currículo tradicional */
+  body > *:not(#printable-resume) {
+    display: none !important;
+  }
+
+  #printable-resume {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+
+  #printable-resume *,
+  #printable-resume *::before,
+  #printable-resume *::after {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    filter: none !important;
+  }
+
+  /* Cabeçalho do Currículo */
+  .cv-header {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    border-bottom: 1.5px solid #1f2937;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+  }
+
+  .cv-header-main {
+    flex: 1;
+  }
+
+  .cv-header h1 {
+    font-size: 19pt !important;
+    font-weight: 700 !important;
+    color: #111827 !important;
+    margin: 0 0 3px 0 !important;
+    letter-spacing: 0.2px;
+  }
+
+  .cv-role {
+    font-size: 11pt !important;
+    font-weight: 600 !important;
+    color: #374151 !important;
+    margin: 0 0 6px 0 !important;
+  }
+
+  .cv-contacts,
+  .cv-links {
+    font-size: 9pt !important;
+    color: #374151 !important;
+    line-height: 1.4 !important;
+  }
+
+  .cv-sep {
+    margin: 0 6px;
+    color: #9ca3af !important;
+  }
+
+  .cv-photo-wrap {
+    width: 78px;
+    height: 94px;
+    border: 1px solid #d1d5db;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+
+  .cv-photo-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* Seções do Currículo */
+  .cv-section {
+    margin-bottom: 13px;
+  }
+
+  .cv-section h2 {
+    font-size: 11pt !important;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: #111827 !important;
+    border-bottom: 1px solid #d1d5db;
+    padding-bottom: 3px;
+    margin: 0 0 7px 0 !important;
+    page-break-after: avoid;
+  }
+
+  .cv-section p {
+    font-size: 9.5pt !important;
+    color: #1f2937 !important;
+    margin: 0 !important;
+    text-align: justify;
+  }
+
+  /* Entradas de Formação e Experiência */
+  .cv-entry {
+    margin-bottom: 9px;
+    page-break-inside: avoid;
+  }
+
+  .cv-entry:last-child {
+    margin-bottom: 0;
+  }
+
+  .cv-entry-head {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 3px;
+  }
+
+  .cv-entry-head strong {
+    font-size: 10pt !important;
+    color: #111827 !important;
+    font-weight: 700 !important;
+  }
+
+  .cv-period {
+    font-size: 8.5pt !important;
+    color: #4b5563 !important;
+    white-space: nowrap;
+  }
+
+  .cv-list {
+    margin: 0 !important;
+    padding-left: 16px !important;
+    list-style-type: disc !important;
+  }
+
+  .cv-list li {
+    font-size: 9.2pt !important;
+    color: #1f2937 !important;
+    margin-bottom: 2.5px;
+    line-height: 1.4 !important;
+  }
+
+  /* Competências Técnicas */
+  .cv-skills-grid {
+    display: flex !important;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 9.2pt !important;
+    color: #1f2937 !important;
+  }
+}

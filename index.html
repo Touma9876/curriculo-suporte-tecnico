@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Currículo Digital Cinematográfico - Operador de Suporte Técnico e Help Desk N1/N2. Perfil profissional, pitch em vídeo, linha do tempo, matriz de competências de TI, minigame técnico e ferramentas de rede.">
+  <meta name="author" content="Aluno de Suporte Técnico">
+  <title>Currículo Digital Cinematográfico | Operador de Suporte Técnico</title>
+
+  <!-- Folhas de Estilos -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('site_theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Fontes de Alta Fidelidade (com fallback nativo no CSS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Canvas de Fundo Dinâmico (Topologia e Partículas de Rede) -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="cyber-grid-overlay" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       CURRÍCULO TRADICIONAL PARA IMPRESSÃO / PDF (Apenas na impressão)
+  ============================================================ -->
+  <div id="printable-resume" class="printable-resume" style="display: none;">
+    <div class="cv-header">
+      <div class="cv-header-main">
+        <h1 id="print-student-name">Alexandre Silva</h1>
+        <div id="print-student-role" class="cv-role">Operador de Suporte Técnico & Help Desk N1/N2</div>
+        <div class="cv-contacts">
+          <span id="print-student-location">São Paulo, SP - Brasil</span>
+          <span class="cv-sep">•</span>
+          <span id="print-student-phone">(11) 98765-4321</span>
+          <span class="cv-sep">•</span>
+          <span id="print-student-email">contato.alexandre@email.com</span>
+        </div>
+        <div class="cv-links">
+          <span>LinkedIn: <span id="print-student-linkedin">linkedin.com/in/alexandre-suporte</span></span>
+          <span class="cv-sep">•</span>
+          <span>GitHub: <span id="print-student-github">github.com/alexandre-suporte</span></span>
+        </div>
+      </div>
+      <div id="print-photo-wrap" class="cv-photo-wrap" style="display: none;">
+        <img id="print-student-photo" src="" alt="Foto do Candidato">
+      </div>
+    </div>
+
+    <section class="cv-section">
+      <h2>Resumo Profissional</h2>
+      <p id="print-student-summary">
+        Profissional capacitado para diagnosticar e solucionar incidentes de hardware, redes de computadores (TCP/IP), sistemas operacionais Windows e Linux, além de suporte ao usuário alinhado aos princípios da ITIL v4 e segurança da informação.
+      </p>
+    </section>
+
+    <section class="cv-section">
+      <h2>Formação Técnica</h2>
+      <div class="cv-entry">
+        <div class="cv-entry-head">
+          <strong>Formação em Suporte Técnico em Informática</strong>
+          <span class="cv-period">Concluído</span>
+        </div>
+        <ul class="cv-list">
+          <li><strong>Arquitetura e Manutenção de Hardware:</strong> Montagem de computadores, testes de fontes ATX com multímetro digital, diagnósticos de códigos POST, aplicação de pasta térmica e proteção ESD.</li>
+          <li><strong>Sistemas Operacionais e Linha de Comando:</strong> Administração de Windows 10/11, Windows Server (Active Directory/GPO) e Linux Debian/Ubuntu, automação via Bash e PowerShell.</li>
+          <li><strong>Redes de Computadores e Conectividade:</strong> Crimpagem e certificação Cat6 (TIA/EIA 568A/B), cálculo de sub-redes IPv4 (CIDR), switches gerenciáveis L2, VLANs, DHCP e DNS.</li>
+          <li><strong>Cibersegurança e Conformidade:</strong> Firewall de borda (pfSense), rotinas de Backup 3-2-1, autenticação 2FA/MFA, prevenção a malwares/phishing e boas práticas da LGPD.</li>
+          <li><strong>Atendimento ao Usuário e Help Desk:</strong> Suporte N1 e N2 alinhado à ITIL v4, gestão de chamados e SLA no GLPI, acesso remoto (AnyDesk/RDP) e documentação em Base de Conhecimento.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Experiência Prática e Projetos Técnicos</h2>
+
+      <div class="cv-entry">
+        <div class="cv-entry-head">
+          <strong>Implantação de Central GLPI & Inventário Automatizado (OCS Inventory)</strong>
+          <span class="cv-period">GLPI 10 • OCS • Debian 12 • MariaDB • Apache</span>
+        </div>
+        <ul class="cv-list">
+          <li>Estruturação de central de Help Desk para atendimento de 45 estações de trabalho em servidor Debian Linux com banco MariaDB.</li>
+          <li>Configuração de fluxos de triagem e SLAs em conformidade com ITIL, reduzindo em 68% o tempo médio de primeiro atendimento (TMA) e mapeando 100% dos ativos de hardware.</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-head">
+          <strong>Infraestrutura de Rede Corporativa Segura & Servidor de Arquivos Samba</strong>
+          <span class="cv-period">pfSense • Samba 4 • VLANs 802.1Q • RAID 1 • Cat6</span>
+        </div>
+        <ul class="cv-list">
+          <li>Planejamento e implementação física e lógica com cabeamento estruturado Cat6 certificado e segmentação em VLANs no firewall pfSense (Diretoria, Operacional e Visitantes).</li>
+          <li>Configuração de servidor de arquivos Samba 4 com permissões autenticadas por grupos e redundância de armazenamento em RAID 1.</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-head">
+          <strong>Automação de Manutenção Preventiva em Estações Windows</strong>
+          <span class="cv-period">PowerShell • Task Scheduler • SMART • SFC/DISM</span>
+        </div>
+        <ul class="cv-list">
+          <li>Desenvolvimento de script em PowerShell para limpeza de arquivos temporários, verificação de integridade do sistema (DISM/SFC), backup de perfis e diagnóstico de saúde de discos (SMART).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Competências Técnicas</h2>
+      <div class="cv-skills-grid">
+        <div><strong>Hardware:</strong> Diagnóstico de bancada, montagem, multímetro, BIOS/UEFI, códigos POST, manutenção preventiva e corretiva.</div>
+        <div><strong>Redes:</strong> TCP/IP, sub-redes IPv4 (CIDR), diagnóstico (ping, tracert, nslookup, netstat), cabeamento Cat6, VLANs, DHCP, DNS, pfSense.</div>
+        <div><strong>Sistemas:</strong> Windows 10/11, Active Directory, GPO, Linux Debian/Ubuntu, terminal Bash, PowerShell, systemd e cron.</div>
+        <div><strong>Suporte & Segurança:</strong> Help Desk N1/N2, GLPI, Jira, ITIL v4, gestão de SLA, AnyDesk/RDP, Backup 3-2-1, EDR/antimalware e LGPD.</div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============================================================
+       NAVBAR HUD PRINCIPAL (Telas Digitais)
+  ============================================================ -->
+  <header class="hud-header">
+    <div class="container hud-nav-wrapper">
+      <div class="brand-badge">
+        <div class="brand-logo-icon">TI</div>
+        <div>
+          <span>SUPORTE.TECH</span>
+          <span class="status-indicator">
+            <span class="status-dot"></span> DISPONÍVEL
+          </span>
+        </div>
+      </div>
+
+      <nav aria-label="Navegação do Currículo">
+        <ul class="nav-links">
+          <li><a href="#perfil">Perfil</a></li>
+          <li><a href="#pitch">Vídeo Pitch</a></li>
+          <li><a href="#trajetoria">Evolução</a></li>
+          <li><a href="#competencias">Habilidades</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#minigame">Minigame TI</a></li>
+          <li><a href="#laboratorio">Laboratório & CLI</a></li>
+          <li><a href="#prompts-ia">Bastidores IA</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Alternador de Tema Claro / Escuro -->
+        <button id="toggle-theme-btn" class="theme-toggle-btn" title="Alternar entre Modo Claro e Modo Escuro" aria-label="Alternar tema claro ou escuro">
+          <span id="theme-icon">🌙</span>
+          <span id="theme-status-text">Escuro</span>
+        </button>
+
+        <!-- Alternador de Efeitos Sonoros -->
+        <button id="toggle-audio-btn" class="audio-toggle-btn" title="Alternar efeitos sonoros sintetizados nativos">
+          <div class="sound-bars active">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+          <span id="sound-status-text">FX: ON</span>
+        </button>
+
+        <!-- Botão Acesso do Aluno / Modo de Edição (Senha: 1234) -->
+        <button id="open-admin-btn" class="btn-admin-access" title="Acessar modo de edição completa da página (requer senha 1234)">
+          🔒 Área do Aluno
+        </button>
+
+        <!-- Botão Imprimir Currículo / Exportar PDF -->
+        <button id="print-resume-btn" class="btn-print" title="Gerar versão executiva em PDF para recrutadores">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          Imprimir / PDF
+        </button>
+
+        <!-- Menu Hambúrguer Mobile -->
+        <button id="hamburger-menu" class="hamburger-btn" aria-label="Abrir Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       SEÇÃO HERO / APRESENTAÇÃO CINEMATOGRÁFICA
+  ============================================================ -->
+  <section id="perfil" class="hero-section">
+    <div class="container hero-content">
+      <div class="hero-text-col">
+        <div class="hero-tagline float-hud">
+          <span class="status-dot"></span> SISTEMA OPERACIONAL: PRONTO PARA PRODUÇÃO
+        </div>
+        <h1 class="hero-title">Operador de Suporte Técnico</h1>
+        <div class="hero-subtitle">
+          <span id="display-student-role">&gt; Infraestrutura, Redes & Atendimento Ágil</span>
+          <span class="cursor-blink"></span>
+        </div>
+        <p id="display-hero-description" class="hero-description">
+          Profissional capacitado para diagnosticar e solucionar incidentes de hardware, redes de computadores (TCP/IP), sistemas operacionais Windows e Linux, além de suporte ao usuário alinhado aos princípios da ITIL v4 e segurança da informação.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#pitch" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Assistir Pitch Pessoal (60s)
+          </a>
+          <a href="#minigame" class="btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 12h4m-2-2v4m8-2h.01m3 0h.01"/></svg>
+            Jogar Minigame de Suporte
+          </a>
+          <a href="#laboratorio" class="btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            Terminal & Ferramentas
+          </a>
+        </div>
+
+        <!-- Estatísticas HUD -->
+        <div class="hero-stats-hud">
+          <div class="stat-item">
+            <span class="stat-val">99.4%</span>
+            <span class="stat-label">SLA de Resolução</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-val">100%</span>
+            <span class="stat-label">Conhecimento Real</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-val">N1 / N2</span>
+            <span class="stat-label">Pronto p/ Atuação</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card Holográfico do Aluno -->
+      <div class="hero-avatar-col">
+        <div class="hero-avatar-card glow-cyan">
+          <div class="avatar-image-frame">
+            <!-- Representação visual do Aluno Técnico -->
+            <svg viewBox="0 0 200 200" width="100%" height="100%" style="background:#091224;">
+              <defs>
+                <linearGradient id="grad-tech" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#00f0ff" />
+                  <stop offset="100%" stop-color="#3b82f6" />
+                </linearGradient>
+              </defs>
+              <circle cx="100" cy="70" r="38" fill="url(#grad-tech)" opacity="0.85" />
+              <path d="M35 175 C 35 125, 165 125, 165 175 Z" fill="url(#grad-tech)" opacity="0.75" />
+              <!-- Headset de Suporte Técnico -->
+              <path d="M58 70 A 42 42 0 0 1 142 70" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+              <rect x="52" y="62" width="12" height="22" rx="6" fill="#00f0ff"/>
+              <rect x="136" y="62" width="12" height="22" rx="6" fill="#00f0ff"/>
+              <path d="M60 80 Q 75 105 95 100" fill="none" stroke="#00f0ff" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="97" cy="100" r="4" fill="#10b981"/>
+            </svg>
+            <div class="avatar-badge-tag">HELP DESK & NOC N1</div>
+          </div>
+          <div class="inline-photo-controls">
+            <input type="file" id="inline-photo-input" accept="image/*" style="display:none;">
+            <label for="inline-photo-input" class="inline-edit-pill">📷 Alterar Foto</label>
+            <button type="button" id="inline-remove-photo-btn" class="inline-edit-pill danger">🗑️ Remover Foto</button>
+          </div>
+          <div class="avatar-bio-footer">
+            <h3 id="display-student-name">Alexandre Silva</h3>
+            <p id="display-student-bio">Formando em Suporte Técnico em Informática com ênfase em redes, manutenção e atendimento ao usuário.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO: VÍDEO PESSOAL (PITCH DE 45 A 90 SEGUNDOS)
+  ============================================================ -->
+  <section id="pitch" class="section-wrapper">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Apresentação Pessoal em Vídeo</span>
+        <h2>Pitch do Aluno (Voz e Imagem Próprias)</h2>
+        <p>Apresentação direta de 45 a 90 segundos com minha trajetória, conhecimentos consolidados, projeto marcante e objetivos profissionais no mercado de tecnologia.</p>
+      </div>
+
+      <div class="video-pitch-grid">
+        <!-- Player de Vídeo Customizado Estilo HUD -->
+        <div class="video-player-container">
+          <div class="video-frame-inner">
+            <video id="pitch-video" playsinline preload="metadata">
+              <!-- Arquivo padrão ou carregado pelo usuário -->
+              <source src="assets/video/pitch-demo.mp4" type="video/mp4">
+              <track kind="subtitles" src="assets/video/legendas.vtt" srclang="pt" label="Português" default>
+              Seu navegador não suporta a tag de vídeo HTML5.
+            </video>
+
+            <!-- Canvas Interativo de Demonstração (Fallback caso o vídeo local não tenha sido gerado ainda) -->
+            <canvas id="video-sim-canvas" style="width:100%; height:100%; display:none;"></canvas>
+
+            <!-- Overlay de Scanlines Retrô -->
+            <div class="scanlines-overlay" aria-hidden="true"></div>
+          </div>
+
+          <!-- Controles do Player de Vídeo -->
+          <div class="video-controls">
+            <button id="video-play-btn" class="play-pause-btn" aria-label="Play/Pause">
+              <span id="play-icon">▶</span>
+            </button>
+            <div id="video-progress-wrap" class="video-progress-bar-wrap">
+              <div id="video-progress-fill" class="video-progress-bar-fill"></div>
+            </div>
+            <div id="video-time-display" class="video-time-display">00:00 / 01:08</div>
+            <button id="toggle-scanlines-btn" class="tool-tab-btn" style="padding:4px 8px; font-size:0.75rem;" title="Alternar scanlines">CRT FX</button>
+            <button id="video-fullscreen-btn" class="fullscreen-btn" aria-label="Tela Cheia">⛶</button>
+          </div>
+
+          <!-- Dropzone para Carregar Vídeo Gravado pelo Aluno -->
+          <div id="video-dropzone" class="video-drag-box">
+            <div>
+              <span id="drop-filename">🎬 <strong>Carregar sua gravação MP4:</strong> Arraste o arquivo aqui ou selecione ao lado</span>
+            </div>
+            <div>
+              <input type="file" id="video-file-input" accept="video/mp4,video/webm" style="display:none;">
+              <label for="video-file-input">Selecionar Vídeo</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Painel de Transcrição Sincronizada removido a pedido do usuário -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO: LINHA DO TEMPO (EVOLUÇÃO DURANTE O CURSO)
+  ============================================================ -->
+  <section id="trajetoria" class="section-wrapper">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Jornada de Aprendizado</span>
+        <h2>Linha do Tempo da Formação Técnica</h2>
+        <p>Acompanhe a progressão prática de competências desenvolvidas ao longo de cada módulo do curso de Suporte Técnico.</p>
+      </div>
+
+      <div class="section-edit-toolbar">
+        <button type="button" id="add-timeline-btn" class="btn-add-portfolio">➕ Adicionar Marco na Linha do Tempo</button>
+      </div>
+
+      <div class="timeline-stepper">
+        <!-- Módulo 1 -->
+        <div class="timeline-step">
+          <div class="timeline-node-icon">01</div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-module-tag">Módulo 1 • Arquitetura e Manutenção de Hardware</span>
+              <span class="timeline-period">Concluído</span>
+            </div>
+            <h3>Diagnóstico de Bancada e Montagem de Computadores</h3>
+            <p>Montagem física de computadores, testes de fontes de alimentação ATX com multímetro digital, aplicação de pasta térmica com condutividade de alto rendimento, diagnóstico de códigos POST e manuseio seguro antiestático (ESD).</p>
+            <div class="timeline-tags">
+              <span class="tech-tag">Multímetro</span>
+              <span class="tech-tag">Memória DDR4/DDR5</span>
+              <span class="tech-tag">Pasta Térmica</span>
+              <span class="tech-tag">BIOS/UEFI</span>
+              <span class="tech-tag">ESD Protection</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Módulo 2 -->
+        <div class="timeline-step">
+          <div class="timeline-node-icon">02</div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-module-tag">Módulo 2 • Sistemas Operacionais e Linha de Comando</span>
+              <span class="timeline-period">Concluído</span>
+            </div>
+            <h3>Administração de Ambientes Windows 10/11 & Linux Debian</h3>
+            <p>Gerenciamento de processos, serviços e permissões de usuários. Instalação e configuração de distribuições Debian e Ubuntu Server via CLI, automação básica com scripts Bash e PowerShell, além de recuperação de inicialização.</p>
+            <div class="timeline-tags">
+              <span class="tech-tag">Windows 11 Pro</span>
+              <span class="tech-tag">Debian Linux</span>
+              <span class="tech-tag">Bash Script</span>
+              <span class="tech-tag">PowerShell</span>
+              <span class="tech-tag">Systemd & Cron</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Módulo 3 -->
+        <div class="timeline-step">
+          <div class="timeline-node-icon">03</div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-module-tag">Módulo 3 • Redes de Computadores e Conectividade</span>
+              <span class="timeline-period">Concluído</span>
+            </div>
+            <h3>Cabeamento Estruturado, Roteamento e Serviços de Rede</h3>
+            <p>Crimpagem e certificação de cabos de rede Cat6 (padrões TIA/EIA 568A e 568B). Endereçamento IPv4 com cálculo de máscaras e sub-redes (CIDR), configuração de switches gerenciáveis L2, roteadores Wi-Fi corporativos, DHCP e DNS.</p>
+            <div class="timeline-tags">
+              <span class="tech-tag">TCP/IP</span>
+              <span class="tech-tag">Subnetting CIDR</span>
+              <span class="tech-tag">Switches VLANs</span>
+              <span class="tech-tag">Cat6 UTP</span>
+              <span class="tech-tag">DNS & DHCP</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Módulo 4 -->
+        <div class="timeline-step">
+          <div class="timeline-node-icon">04</div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-module-tag">Módulo 4 • Cibersegurança e Políticas de Acesso</span>
+              <span class="timeline-period">Concluído</span>
+            </div>
+            <h3>Prevenção de Incidentes, Backup 3-2-1 e Conformidade LGPD</h3>
+            <p>Implementação de políticas de senha forte e autenticação em dois fatores (2FA). Configuração de regras de firewall de borda (pfSense), isolamento de ameaças como Ransomware e Phishing, e rotinas de backup seguro.</p>
+            <div class="timeline-tags">
+              <span class="tech-tag">Firewall pfSense</span>
+              <span class="tech-tag">Backup 3-2-1</span>
+              <span class="tech-tag">Antimalware EDR</span>
+              <span class="tech-tag">2FA / MFA</span>
+              <span class="tech-tag">LGPD</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Módulo 5 -->
+        <div class="timeline-step">
+          <div class="timeline-node-icon">05</div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-module-tag">Módulo 5 • Atendimento ao Usuário, ITIL e Help Desk</span>
+              <span class="timeline-period">Concluído</span>
+            </div>
+            <h3>Gestão de Incidentes com SLA, GLPI e Suporte Remoto Humanizado</h3>
+            <p>Práticas de atendimento Nível 1 e N2 alinhadas à biblioteca ITIL v4. Gestão do ciclo de vida de tickets, cumprimento rigoroso de SLA, acesso remoto seguro (AnyDesk, RDP), documentação de Base de Conhecimento e empatia com o cliente.</p>
+            <div class="timeline-tags">
+              <span class="tech-tag">GLPI 10</span>
+              <span class="tech-tag">ITIL v4</span>
+              <span class="tech-tag">SLA Management</span>
+              <span class="tech-tag">AnyDesk / RDP</span>
+              <span class="tech-tag">Base de Conhecimento</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO: CONHECIMENTOS REAIS (MATRIZ DE COMPETÊNCIAS)
+  ============================================================ -->
+  <section id="competencias" class="section-wrapper">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Habilidades Verificáveis</span>
+        <h2>Matriz de Conhecimentos Técnicos Reais</h2>
+        <p>Competências consolidadas em bancada de testes, laboratórios de infraestrutura e cenários práticos de help desk.</p>
+      </div>
+
+      <!-- Filtros por Categoria -->
+      <div class="skills-filter-nav">
+        <button class="skill-tab-btn active" data-category="all">Todas as Áreas</button>
+        <button class="skill-tab-btn" data-category="hardware">Hardware & Manutenção</button>
+        <button class="skill-tab-btn" data-category="redes">Redes & Conectividade</button>
+        <button class="skill-tab-btn" data-category="sistemas">Sistemas Operacionais</button>
+        <button class="skill-tab-btn" data-category="seguranca">Cibersegurança</button>
+        <button class="skill-tab-btn" data-category="suporte">Atendimento & ITIL</button>
+      </div>
+
+      <div class="section-edit-toolbar">
+        <button type="button" id="add-skill-btn" class="btn-add-portfolio">➕ Adicionar Competência</button>
+      </div>
+
+      <!-- Grid de Habilidades -->
+      <div class="skills-grid">
+        <!-- Card 1 -->
+        <div class="skill-card" data-category="hardware">
+          <div class="skill-card-top">
+            <div class="skill-icon-box">⚡</div>
+            <span class="skill-level-badge">Avançado</span>
+          </div>
+          <h4>Diagnóstico e Manutenção de Hardware</h4>
+          <p>Montagem, substituição de peças, aferição de tensões com multímetro, identificação de bipes de POST e manutenção preventiva de coolers e pastas térmicas.</p>
+          <div class="skill-meter-wrap">
+            <div class="skill-meter-label">
+              <span>Proficiência Prática</span>
+              <span>95%</span>
+            </div>
+            <div class="skill-meter-track">
+              <div class="skill-meter-fill" style="width: 95%;"></div>
+            </div>
+          </div>
+          <button class="btn-evidence" data-evidence="hardware">Ver Evidência Técnica</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="skill-card" data-category="redes">
+          <div class="skill-card-top">
+            <div class="skill-icon-box">🌐</div>
+            <span class="skill-level-badge">Sólido</span>
+          </div>
+          <h4>Redes TCP/IP & Cabeamento Cat6</h4>
+          <p>Cálculo de sub-redes IPv4 (CIDR), resolução de problemas com ping/tracert/nslookup, crimpagem 568A/B e configuração de roteadores e switches.</p>
+          <div class="skill-meter-wrap">
+            <div class="skill-meter-label">
+              <span>Proficiência Prática</span>
+              <span>90%</span>
+            </div>
+            <div class="skill-meter-track">
+              <div class="skill-meter-fill" style="width: 90%;"></div>
+            </div>
+          </div>
+          <button class="btn-evidence" data-evidence="rede">Ver Evidência Técnica</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="skill-card" data-category="sistemas">
+          <div class="skill-card-top">
+            <div class="skill-icon-box">🐧</div>
+            <span class="skill-level-badge">Avançado</span>
+          </div>
+          <h4>Linux Debian/Ubuntu & Terminal Bash</h4>
+          <p>Instalação de pacotes, manipulação de arquivos, gerenciamento de permissões (chmod/chown), monitoramento de serviços (systemctl) e automação por scripts.</p>
+          <div class="skill-meter-wrap">
+            <div class="skill-meter-label">
+              <span>Proficiência Prática</span>
+              <span>88%</span>
+            </div>
+            <div class="skill-meter-track">
+              <div class="skill-meter-fill" style="width: 88%;"></div>
+            </div>
+          </div>
+          <button class="btn-evidence" data-evidence="glpi">Ver Evidência Técnica</button>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="skill-card" data-category="sistemas">
+          <div class="skill-card-top">
+            <div class="skill-icon-box">🪟</div>
+            <span class="skill-level-badge">Avançado</span>
+          </div>
+          <h4>Ambiente Windows 10/11 & Active Directory</h4>
+          <p>Ingresso de máquinas em domínio, gerenciamento de usuários no AD, configuração de GPO básica, mapeamento de discos de rede e scripts PowerShell.</p>
+          <div class="skill-meter-wrap">
+            <div class="skill-meter-label">
+              <span>Proficiência Prática</span>
+              <span>92%</span>
+            </div>
+            <div class="skill-meter-track">
+              <div class="skill-meter-fill" style="width: 92%;"></div>
+            </div>
+          </div>
+          <button class="btn-evidence" data-evidence="rede">Ver Evidência Técnica</button>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="skill-card" data-category="suporte">
+          <div class="skill-card-top">
+            <div class="skill-icon-box">🎧</div>
+            <span class="skill-level-badge">Especialista</span>
+          </div>
+          <h4>Gestão de Chamados & ITIL v4 (GLPI / Jira)</h4>
+          <p>Triagem assertiva, priorização por impacto e urgência, cumprimento estrito de SLA, criação de manuais para Base de Conhecimento e suporte remoto.</p>
+          <div class="skill-meter-wrap">
+            <div class="skill-meter-label">
+              <span>Proficiência Prática</span>
+              <span>96%</span>
+            </div>
+            <div class="skill-meter-track">
+              <div class="skill-meter-fill" style="width: 96%;"></div>
+            </div>
+          </div>
+          <button class="btn-evidence" data-evidence="glpi">Ver Evidência Técnica</button>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="skill-card" data-category="seguranca">
+          <div class="skill-card-top">
+            <div class="skill-icon-box">🛡️</div>
+            <span class="skill-level-badge">Sólido</span>
+          </div>
+          <h4>Segurança da Informação & Prevenção</h4>
+          <p>Isolamento de malwares, configuração de regras de Firewall no host e borda, conscientização anti-phishing e aplicação de rotinas de Backup 3-2-1.</p>
+          <div class="skill-meter-wrap">
+            <div class="skill-meter-label">
+              <span>Proficiência Prática</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-meter-track">
+              <div class="skill-meter-fill" style="width: 85%;"></div>
+            </div>
+          </div>
+          <button class="btn-evidence" data-evidence="rede">Ver Evidência Técnica</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO: TRABALHOS DO CURSO (PROJETOS REAIS COM EVIDÊNCIAS)
+  ============================================================ -->
+  <section id="projetos" class="section-wrapper">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Portfólio Prático</span>
+        <h2>Trabalhos Realizados no Curso</h2>
+        <p>Projetos práticos desenvolvidos durante a formação, com ferramentas utilizadas, arquitetura técnica e evidências de entrega.</p>
+      </div>
+
+      <div class="portfolio-edit-toolbar">
+        <button type="button" id="add-project-btn" class="btn-add-portfolio">
+          ➕ Adicionar Projeto ao Portfólio
+        </button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Projeto 1 -->
+        <div class="project-card">
+          <div class="project-header-meta">
+            <span class="project-category">Help Desk & Gestão de Ativos</span>
+            <span class="status-indicator"><span class="status-dot"></span> Entregue</span>
+          </div>
+          <h3>Implantação de Central GLPI & Inventário OCS</h3>
+          <p class="project-description">
+            Configuração de uma infraestrutura completa de Help Desk para atendimento de 45 estações de trabalho. O projeto envolveu servidor Debian Linux, banco de dados MariaDB, estruturação de fluxos de chamados com conformidade ITIL e coleta automática de hardware via agente OCS Inventory.
+          </p>
+          <div class="project-highlight-box">
+            <strong>Impacto Comprovado:</strong> Redução de 68% no tempo médio de primeiro atendimento (TMA) e 100% dos ativos mapeados em tempo real.
+          </div>
+          <div class="project-tools-wrap">
+            <span>Ferramentas Utilizadas:</span>
+            <div class="timeline-tags">
+              <span class="tech-tag">GLPI 10</span>
+              <span class="tech-tag">OCS Inventory</span>
+              <span class="tech-tag">Debian 12</span>
+              <span class="tech-tag">MariaDB</span>
+              <span class="tech-tag">Apache</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <button class="btn-primary" style="padding:8px 16px; font-size:0.85rem;" data-evidence="glpi">
+              Ver Evidências & Métricas
+            </button>
+          </div>
+        </div>
+
+        <!-- Projeto 2 -->
+        <div class="project-card">
+          <div class="project-header-meta">
+            <span class="project-category">Infraestrutura & Redes</span>
+            <span class="status-indicator"><span class="status-dot"></span> Homologado</span>
+          </div>
+          <h3>Rede Corporativa Segura & File Server Samba</h3>
+          <p class="project-description">
+            Planejamento e implementação de uma infraestrutura física e lógica para um escritório contábil. Segmentação de rede em VLANs no firewall pfSense (Diretoria, Operacional e Visitantes), cabeamento Cat6 certificado e servidor Samba com permissões NTFS granulares e espelhamento RAID 1.
+          </p>
+          <div class="project-highlight-box">
+            <strong>Impacto Comprovado:</strong> Isolamento total contra acessos indevidos na rede de visitantes e redundância garantida contra queima de disco rígido.
+          </div>
+          <div class="project-tools-wrap">
+            <span>Ferramentas Utilizadas:</span>
+            <div class="timeline-tags">
+              <span class="tech-tag">pfSense</span>
+              <span class="tech-tag">Samba 4</span>
+              <span class="tech-tag">VLANs 802.1Q</span>
+              <span class="tech-tag">RAID 1</span>
+              <span class="tech-tag">Cabo Cat6</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <button class="btn-primary" style="padding:8px 16px; font-size:0.85rem;" data-evidence="rede">
+              Ver Topologia & Relatório
+            </button>
+          </div>
+        </div>
+
+        <!-- Projeto 3 (Bônus) -->
+        <div class="project-card">
+          <div class="project-header-meta">
+            <span class="project-category">Automação & Suporte</span>
+            <span class="status-indicator"><span class="status-dot"></span> Em Produção</span>
+          </div>
+          <h3>Script de Manutenção Preventiva PowerShell</h3>
+          <p class="project-description">
+            Criação de script automatizado em PowerShell para rotinas semanais de suporte: limpeza de arquivos temporários (%temp%), verificação de integridade de arquivos de sistema (SFC /scannow), backup automático de perfis e geração de relatório de saúde de disco (SMART).
+          </p>
+          <div class="project-highlight-box">
+            <strong>Impacto Comprovado:</strong> Economia de 25 minutos de atendimento manual por computador agendado.
+          </div>
+          <div class="project-tools-wrap">
+            <span>Ferramentas Utilizadas:</span>
+            <div class="timeline-tags">
+              <span class="tech-tag">PowerShell</span>
+              <span class="tech-tag">Task Scheduler</span>
+              <span class="tech-tag">SMART Diagnostics</span>
+              <span class="tech-tag">Windows Server</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <button class="btn-secondary" style="padding:8px 16px; font-size:0.85rem;" onclick="window.openModalDirect('<h3>💻 Script PowerShell de Manutenção</h3><p>Rotina executada em estações Windows 10/11 para manutenção preventiva autônoma.</p><pre style=\'background:#030712; padding:12px; border-radius:6px; color:#38bdf8; font-size:0.8rem; overflow-x:auto;\'># Script de Saúde e Limpeza N1\nClear-RecycleBin -Force -ErrorAction SilentlyContinue\nRemove-Item -Path \"$env:TEMP\\*\" -Recurse -Force -ErrorAction SilentlyContinue\nDISM.exe /Online /Cleanup-image /Restorehealth\nsfc /scannow\nGet-PhysicalDisk | Select-Object DeviceId, FriendlyName, OperationalStatus, HealthStatus</pre>');">
+              Ver Código do Script
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO: MINIGAME DE TI "HELP DESK RUSH" (JOGO FUNCIONAL)
+  ============================================================ -->
+  <section id="minigame" class="section-wrapper minigame-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Experiência Interativa Gamificada</span>
+        <h2>Minigame: Help Desk Rush (Triagem & Resolução)</h2>
+        <p>Coloque à prova o raciocínio técnico de um suporte de primeira linha. Atenda chamados urgentes, solucione incidentes verídicos de TI e mantenha a satisfação dos usuários em alta!</p>
+      </div>
+
+      <div class="minigame-card-frame">
+        <!-- Barra de Status do Jogo (HUD Superior) -->
+        <div class="minigame-topbar">
+          <div class="minigame-stat-pill">
+            <span>Pontuação:</span>
+            <span id="game-score-val" class="minigame-stat-val">0</span>
+          </div>
+          <div class="minigame-stat-pill">
+            <span>Combo:</span>
+            <span id="game-combo-val" class="minigame-stat-val">x0</span>
+          </div>
+          <div class="minigame-stat-pill">
+            <span>SLA Restante:</span>
+            <span id="game-timer-val" class="minigame-stat-val" style="color:var(--accent-cyan);">20s</span>
+          </div>
+          <div class="minigame-stat-pill">
+            <span>Satisfação dos Usuários:</span>
+            <div class="gauge-bar-wrap">
+              <div id="game-gauge-fill" class="gauge-bar-fill"></div>
+            </div>
+          </div>
+          <div class="minigame-stat-pill">
+            <span>Recorde:</span>
+            <span id="game-highscore-val" class="minigame-stat-val">0</span>
+          </div>
+        </div>
+
+        <!-- Tela 1: Inicial / Instruções -->
+        <div id="game-start-screen" class="game-screen active game-start-screen">
+          <h3>🎮 Help Desk Rush: O Plantão de TI</h3>
+          <p style="color:var(--text-muted); margin-bottom: 20px;">Você assumiu o turno do Help Desk da empresa corporativa. Incidentes críticos estão chegando!</p>
+          
+          <div class="game-instructions-box">
+            <strong>📋 Regras do Jogo e Diretrizes Técnicas:</strong>
+            <ul>
+              <li>Leia os sintomas descritos no ticket (redes, hardware, segurança, impressoras, DNS).</li>
+              <li>Selecione a ação técnica correta e fundamentada antes que o tempo de SLA acabe.</li>
+              <li>Respostas certas somam pontos, aumentam o combo e elevam a satisfação do cliente.</li>
+              <li>Gambiarras e procedimentos errados derrubam a satisfação. Se chegar a 0%, o turno é encerrado!</li>
+            </ul>
+          </div>
+
+          <button id="start-game-btn" class="btn-primary" style="font-size:1.1rem; padding:14px 36px;">
+            ▶ Iniciar Turno de Suporte
+          </button>
+        </div>
+
+        <!-- Tela 2: Em Jogo (Chamados Ativos) -->
+        <div id="game-play-screen" class="game-screen">
+          <div id="game-ticket-box" class="game-ticket-box">
+            <div class="ticket-header">
+              <span id="ticket-id-display" style="color:var(--accent-cyan); font-weight:700;">TICK-1042</span>
+              <span id="ticket-priority-display" class="ticket-priority-tag">Prioridade: Alta</span>
+              <span id="ticket-client-display" class="ticket-client-info">Solicitante: Diretoria</span>
+            </div>
+            <h4 id="ticket-title-display" class="ticket-problem-title">Título do Chamado</h4>
+            <p id="ticket-desc-display" class="ticket-problem-desc">Descrição detalhada do incidente de TI...</p>
+          </div>
+
+          <!-- Banner de Feedback Didático -->
+          <div id="game-feedback-banner" class="feedback-banner"></div>
+
+          <!-- Opções de Resposta -->
+          <div id="game-answers-grid" class="ticket-answers-grid"></div>
+        </div>
+
+        <!-- Tela 3: Fim de Jogo (Resultados & Ranking) -->
+        <div id="game-end-screen" class="game-screen game-start-screen">
+          <h3 id="game-end-title">🎉 Turno Finalizado!</h3>
+          <p id="game-end-message" style="color:var(--text-muted); max-width:600px; margin:0 auto 20px auto;"></p>
+          <div style="font-size:1.4rem; margin-bottom:12px;">
+            Pontuação Final: <strong id="game-final-score" style="color:var(--accent-cyan);">0</strong> pts
+          </div>
+          <div style="font-size:1.1rem; color:var(--accent-emerald); margin-bottom:28px;">
+            Patente Conquistada: <strong id="game-final-rank">Especialista N2</strong>
+          </div>
+          <button id="restart-game-btn" class="btn-primary">
+            🔄 Jogar Novamente
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO: LABORATÓRIO E RECURSOS ADICIONAIS
+       (Terminal CLI, Simulador de Bancada de Hardware & Calculadora Sub-rede)
+  ============================================================ -->
+  <section id="laboratorio" class="section-wrapper terminal-section hardware-lab-section subnet-calc-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Ferramentas Práticas de TI</span>
+        <h2>Laboratório Interativo & Simuladores</h2>
+        <p>Explore as três ferramentas adicionais desenvolvidas para demonstrar domínio de comandos de rede, bancada física e planejamento IPv4.</p>
+      </div>
+
+      <!-- Abas de Navegação das Ferramentas -->
+      <div class="tools-tabs-nav">
+        <button class="tool-tab-btn active" data-tool-target="tool-terminal">
+          💻 Terminal CLI de Rede
+        </button>
+        <button class="tool-tab-btn" data-tool-target="tool-hardware">
+          🛠️ Laboratório de Bancada (Hardware)
+        </button>
+        <button class="tool-tab-btn" data-tool-target="tool-subnet">
+          🔢 Calculadora de Sub-redes IPv4
+        </button>
+      </div>
+
+      <!-- Ferramenta 1: Terminal CLI Interativo -->
+      <div id="tool-terminal" class="tool-tab-content active">
+        <div class="terminal-window">
+          <div class="terminal-titlebar">
+            <div class="terminal-controls">
+              <span class="t-dot t-red"></span>
+              <span class="t-dot t-yellow"></span>
+              <span class="t-dot t-green"></span>
+            </div>
+            <div class="terminal-title-text">NOC-TERMINAL • BASH/POWERSHELL DIAGNOSTICS (v3.4)</div>
+            <div style="font-size:0.75rem; color:#64748b;">STATUS: CONECTADO</div>
+          </div>
+          <div id="terminal-output" class="terminal-body"></div>
+          <div class="terminal-quick-btns">
+            <span style="font-size:0.75rem; color:#64748b; align-self:center;">Comandos Rápidos:</span>
+            <button class="quick-cmd-btn" data-cmd="help">help</button>
+            <button class="quick-cmd-btn" data-cmd="ipconfig /all">ipconfig /all</button>
+            <button class="quick-cmd-btn" data-cmd="ping 8.8.8.8">ping 8.8.8.8</button>
+            <button class="quick-cmd-btn" data-cmd="tracert google.com">tracert google.com</button>
+            <button class="quick-cmd-btn" data-cmd="nslookup google.com">nslookup</button>
+            <button class="quick-cmd-btn" data-cmd="netstat -ano">netstat -ano</button>
+            <button class="quick-cmd-btn" data-cmd="neofetch">neofetch</button>
+            <button class="quick-cmd-btn" data-cmd="diagnostico">diagnostico</button>
+            <button class="quick-cmd-btn" data-cmd="matrix">matrix</button>
+            <button class="quick-cmd-btn" data-cmd="clear">clear</button>
+          </div>
+          <div style="background:#090e1a; padding:8px 16px; border-top:1px solid rgba(255,255,255,0.05); display:flex; align-items:center;">
+            <span class="terminal-prompt-prefix">admin@noc-terminal:~$</span>
+            <input type="text" id="terminal-input" class="terminal-cmd-input" placeholder="Digite um comando e pressione Enter (ou use os botões acima)..." autocomplete="off" spellcheck="false">
+          </div>
+        </div>
+      </div>
+
+      <!-- Ferramenta 2: Simulador de Bancada de Hardware -->
+      <div id="tool-hardware" class="tool-tab-content">
+        <div class="hardware-lab-grid">
+          <div class="pc-schematic-view">
+            <div>
+              <div class="schematic-status-hud">
+                <span id="hw-system-status"><span style="color:#f59e0b;">STATUS: EQUIPAMENTO EM DIAGNÓSTICO DE BANCADA</span></span>
+                <span>VOLTAGEM: 120V AC</span>
+              </div>
+              <div class="motherboard-visual">
+                <div id="hw-comp-psu" class="hw-component">
+                  <strong style="color:var(--accent-cyan); display:block; font-size:0.85rem;">FONTE ATX 500W</strong>
+                  <span style="font-size:0.75rem; color:#94a3b8;">Linhas +12V, +5V, +3.3V</span>
+                </div>
+                <div id="hw-comp-cpu" class="hw-component">
+                  <strong style="color:var(--accent-cyan); display:block; font-size:0.85rem;">PROCESSADOR (CPU)</strong>
+                  <span style="font-size:0.75rem; color:#94a3b8;">Cooler & Pasta Térmica</span>
+                </div>
+                <div id="hw-comp-ram" class="hw-component">
+                  <strong style="color:var(--accent-cyan); display:block; font-size:0.85rem;">MEMÓRIAS DDR4</strong>
+                  <span style="font-size:0.75rem; color:#94a3b8;">Slots 2 & 4 (Dual Channel)</span>
+                </div>
+                <div id="hw-comp-cmos" class="hw-component">
+                  <strong style="color:var(--accent-cyan); display:block; font-size:0.85rem;">BATERIA CR2032</strong>
+                  <span style="font-size:0.75rem; color:#94a3b8;">CMOS & RTC (3.0V)</span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div style="font-size:0.8rem; color:#64748b; margin-top:14px; margin-bottom:4px;">Log da Bancada em Tempo Real:</div>
+              <div id="hw-lab-log" class="lab-log-box"></div>
+            </div>
+          </div>
+
+          <div class="lab-actions-panel">
+            <h4>Ações Técnicas de Manutenção e Teste</h4>
+            <button class="lab-action-btn" data-hw-action="test-psu">
+              <span>⚡ Medir Linhas da Fonte com Multímetro</span>
+              <span class="status-indicator">Testar</span>
+            </button>
+            <button class="lab-action-btn" data-hw-action="clean-ram">
+              <span>🧼 Limpar Contatos da RAM com Álcool Isopropílico</span>
+              <span class="status-indicator">Higienizar</span>
+            </button>
+            <button class="lab-action-btn" data-hw-action="repaste-cpu">
+              <span>❄️ Substituir Pasta Térmica e Travar Cooler</span>
+              <span class="status-indicator">Aplicar</span>
+            </button>
+            <button class="lab-action-btn" data-hw-action="test-cmos">
+              <span>🔋 Medir Tensão da Bateria CR2032 e Clear CMOS</span>
+              <span class="status-indicator">Resetar</span>
+            </button>
+            <button class="lab-action-btn" data-hw-action="power-on" style="border-color:var(--accent-cyan); background:rgba(0,240,255,0.1);">
+              <span>🔌 Ligar Máquina (Botão Power & Teste de POST)</span>
+              <span style="color:var(--accent-cyan); font-weight:bold;">BOOT</span>
+            </button>
+            <button class="lab-action-btn" data-hw-action="reset-lab" style="margin-top:10px; font-size:0.8rem;">
+              <span>🔄 Reiniciar Bancada de Manutenção</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ferramenta 3: Calculadora de Sub-redes IPv4 -->
+      <div id="tool-subnet" class="tool-tab-content">
+        <div class="subnet-calc-card">
+          <div class="calc-inputs-grid">
+            <div class="form-group">
+              <label for="calc-ip-input">Endereço IP (IPv4):</label>
+              <input type="text" id="calc-ip-input" class="form-input" value="192.168.10.45" placeholder="ex: 192.168.1.1">
+            </div>
+            <div class="form-group">
+              <label for="calc-cidr-select">Máscara / Prefixo (CIDR):</label>
+              <select id="calc-cidr-select" class="form-select">
+                <option value="24" selected>/24 (255.255.255.0 - 254 Hosts)</option>
+                <option value="25">/25 (255.255.255.128 - 126 Hosts)</option>
+                <option value="26">/26 (255.255.255.192 - 62 Hosts)</option>
+                <option value="27">/27 (255.255.255.224 - 30 Hosts)</option>
+                <option value="28">/28 (255.255.255.240 - 14 Hosts)</option>
+                <option value="29">/29 (255.255.255.248 - 6 Hosts)</option>
+                <option value="30">/30 (255.255.255.252 - 2 Hosts Ponto-a-Ponto)</option>
+                <option value="16">/16 (255.255.0.0 - 65.534 Hosts)</option>
+                <option value="8">/8 (255.0.0.0 - 16 Milhões de Hosts)</option>
+              </select>
+            </div>
+            <div>
+              <button id="calc-subnet-btn" class="btn-primary" style="height:44px; padding:0 22px;">Calcular Sub-rede</button>
+            </div>
+          </div>
+
+          <table class="subnet-results-table">
+            <tbody>
+              <tr>
+                <td>Endereço de Rede (Network ID):</td>
+                <td id="res-network-ip">192.168.10.0 /24</td>
+              </tr>
+              <tr>
+                <td>Endereço de Broadcast:</td>
+                <td id="res-broadcast-ip">192.168.10.255</td>
+              </tr>
+              <tr>
+                <td>Primeiro Host Válido:</td>
+                <td id="res-first-host">192.168.10.1</td>
+              </tr>
+              <tr>
+                <td>Último Host Válido:</td>
+                <td id="res-last-host">192.168.10.254</td>
+              </tr>
+              <tr>
+                <td>Quantidade de Hosts Utilizáveis:</td>
+                <td id="res-usable-hosts">254</td>
+              </tr>
+              <tr>
+                <td>Máscara Decimal:</td>
+                <td id="res-netmask-dec">255.255.255.0</td>
+              </tr>
+              <tr>
+                <td>Máscara em Notação Binária:</td>
+                <td id="res-netmask-bin" style="font-size:0.8rem;">11111111.11111111.11111111.00000000</td>
+              </tr>
+              <tr>
+                <td>Classe IPv4:</td>
+                <td id="res-net-class">Classe C (Rede Privada RFC 1918)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO: BASTIDORES COM IA (REGISTRO OBRIGATÓRIO DE 5+ PROMPTS)
+  ============================================================ -->
+  <section id="prompts-ia" class="section-wrapper prompt-modal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Metodologia e IA em Todas as Etapas</span>
+        <h2>Registro de Engenharia de Prompts (IA)</h2>
+        <p>Documentação transparente de pelo menos cinco prompts utilizados no desenvolvimento do currículo digital, demonstrando autonomia, pedidos de correção e melhoria contínua.</p>
+      </div>
+
+      <div class="section-edit-toolbar">
+        <button type="button" id="add-prompt-btn" class="btn-add-portfolio">➕ Adicionar Registro de Prompt</button>
+      </div>
+
+      <div class="prompts-timeline">
+        <!-- Prompt 1 -->
+        <div class="prompt-accordion-item">
+          <div class="prompt-accordion-header">
+            <div class="prompt-title-group">
+              <span class="prompt-tag">Prompt 01 • Arquitetura</span>
+              <strong>Concepção da Estrutura Cinematográfica e Identidade Visual</strong>
+            </div>
+            <span style="color:var(--accent-purple);">▼</span>
+          </div>
+          <div class="prompt-accordion-body">
+            <div class="prompt-quote-box">
+              "Atue como um arquiteto web e diretor criativo de tecnologia. Crie uma proposta completa para um currículo digital cinematográfico de um Operador de Suporte Técnico. O site deve fugir de modelos estáticos tradicionais, usando estética de Central de Operações de TI (NOC/Cyberpunk refinado), com animações fluidas, efeitos sonoros sintetizados nativos, seções para vídeo de apresentação pessoal (pitch com imagem e voz reais), linha do tempo do curso, matriz de competências técnicas, dois projetos práticos documentados e minigame de TI. Apresente a arquitetura técnica sem dependências externas frágeis."
+            </div>
+            <p><strong>Decisão & Validação do Aluno:</strong> Definição da modularização em HTML5/CSS3/ES6 nativos com síntese de áudio procedural via Web Audio API, assegurando portabilidade total para rodar em qualquer navegador sem necessidade de servidor Node.js.</p>
+          </div>
+        </div>
+
+        <!-- Prompt 2 -->
+        <div class="prompt-accordion-item">
+          <div class="prompt-accordion-header">
+            <div class="prompt-title-group">
+              <span class="prompt-tag">Prompt 02 • Gamificação</span>
+              <strong>Engenharia do Minigame "Help Desk Rush" com Lógica Real de TI</strong>
+            </div>
+            <span style="color:var(--accent-purple);">▼</span>
+          </div>
+          <div class="prompt-accordion-body">
+            <div class="prompt-quote-box">
+              "Desenvolva a lógica completa de um jogo interativo em JavaScript chamado 'Help Desk Rush' para ser integrado ao currículo. O jogo deve simular a rotina real de um Suporte Técnico N1/N2: tickets urgentes de clientes e empresas chegam com problemas verídicos (DNS, cabo de rede rompido, falha de POST de memória, ataque de phishing, superaquecimento de CPU). O jogador deve ter tempo limite por ticket, barra de satisfação dos usuários, pontuação, multiplicador de combo e feedback técnico detalhado explicando a resposta certa."
+            </div>
+            <p><strong>Decisão & Validação do Aluno:</strong> Testado o fluxo do jogo e constatada a necessidade de ajustes na experiência sonora e responsividade mobile (gerando o Prompt 3 de correção).</p>
+          </div>
+        </div>
+
+        <!-- Prompt 3 (Pedido de Correção & Melhoria) -->
+        <div class="prompt-accordion-item">
+          <div class="prompt-accordion-header">
+            <div class="prompt-title-group">
+              <span class="prompt-tag" style="background:rgba(245,158,11,0.2); color:#fbbf24; border-color:#f59e0b;">Prompt 03 • CORREÇÃO</span>
+              <strong>Feedback Sonoro em Tempo Real e Balanceamento do Jogo</strong>
+            </div>
+            <span style="color:var(--accent-purple);">▼</span>
+          </div>
+          <div class="prompt-accordion-body">
+            <div class="prompt-quote-box">
+              "O minigame funciona bem, mas está muito silencioso e a dificuldade no celular ficou desbalanceada porque os botões de opção ficaram pequenos. Solicito as seguintes correções: 1) Adicione efeitos sonoros sintetizados em tempo real via Web Audio API (som de 'sucesso/resolvido', 'erro/falha' e 'tick de relógio'); 2) Melhore a responsividade dos cartões de resposta para telas touch; 3) Adicione uma explicação didática detalhada ao final de cada rodada com opção de salvar o recorde localmente no localStorage."
+            </div>
+            <p><strong>Decisão & Validação do Aluno:</strong> Implementado o sintetizador de áudio `SoundEngine` com osciladores de áudio matemáticos, elevando o dinamismo sem gerar dependência de arquivos MP3 externos.</p>
+          </div>
+        </div>
+
+        <!-- Prompt 4 (Pedido de Correção & Acessibilidade) -->
+        <div class="prompt-accordion-item">
+          <div class="prompt-accordion-header">
+            <div class="prompt-title-group">
+              <span class="prompt-tag" style="background:rgba(245,158,11,0.2); color:#fbbf24; border-color:#f59e0b;">Prompt 04 • CORREÇÃO</span>
+              <strong>Player Customizado, Legendas WebVTT e Transcrição Interativa</strong>
+            </div>
+            <span style="color:var(--accent-purple);">▼</span>
+          </div>
+          <div class="prompt-accordion-body">
+            <div class="prompt-quote-box">
+              "Para atender às diretrizes do edital, o vídeo de pitch precisa ser o próprio aluno (não avatar) e ter legendas e transcrição acessível. O player de vídeo nativo do navegador não combina com a estética cinematográfica do site. Crie um player de vídeo customizado em estilo HUD de TI, com suporte a drag-and-drop de arquivo MP4 local (caso o avaliador queira testar um arquivo próprio), controles customizados, suporte a legendas .vtt e uma transcrição interativa sincronizada ao lado do vídeo, onde clicar em qualquer frase pula o vídeo para o segundo correspondente."
+            </div>
+            <p><strong>Decisão & Validação do Aluno:</strong> Integração de sincronização bidirecional entre o `currentTime` do player e as tags da transcrição, além do simulador em canvas para quando o vídeo local ainda não foi posicionado.</p>
+          </div>
+        </div>
+
+        <!-- Prompt 5 (Pedido de Expansão & Impressão) -->
+        <div class="prompt-accordion-item">
+          <div class="prompt-accordion-header">
+            <div class="prompt-title-group">
+              <span class="prompt-tag" style="background:rgba(16,185,129,0.2); color:#34d399; border-color:#10b981;">Prompt 05 • EXPANSÃO</span>
+              <strong>Três Ferramentas Adicionais e Folha de Estilos de Impressão A4</strong>
+            </div>
+            <span style="color:var(--accent-purple);">▼</span>
+          </div>
+          <div class="prompt-accordion-body">
+            <div class="prompt-quote-box">
+              "Gostaria de superar o requisito de 2 funcionalidades adicionais e incluir três: 1) Um Terminal CLI interativo com comandos reais de rede (ping, ipconfig, tracert, neofetch e cenário de resolução de pane); 2) Um Laboratório Virtual de Diagnóstico de Bancada; 3) Uma Calculadora de Sub-redes IPv4. Além disso, quando o recrutador clicar em 'Imprimir / Salvar PDF', o site não pode imprimir o tema escuro com animações quebradas: forneça uma folha de estilo print.css com formatação A4 elegante, profissional e pronta para envio a departamentos de RH."
+            </div>
+            <p><strong>Decisão & Validação do Aluno:</strong> Implementação dos três módulos interativos e regras rigorosas de `@media print` para exportação limpa em PDF executivo de alta densidade.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO: CONTATOS E RODAPÉ
+  ============================================================ -->
+  <footer id="contato" class="footer-section">
+    <div class="container">
+      <div class="section-header" style="margin-bottom:36px;">
+        <span class="section-badge">Canais Profissionais</span>
+        <h2>Vamos Conversar sobre Oportunidades?</h2>
+        <p>Estou pronto para agregar valor imediato à sua equipe de Suporte Técnico, Help Desk ou Operações de Rede (NOC).</p>
+      </div>
+
+      <div class="footer-contacts-grid">
+        <a href="mailto:contato.alexandre@email.com" class="contact-card">
+          <div class="contact-icon">📧</div>
+          <div class="contact-info">
+            <span>E-mail Profissional</span>
+            <strong id="display-student-email">contato.alexandre@email.com</strong>
+          </div>
+        </a>
+
+        <a href="https://wa.me/5511987654321" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <div class="contact-icon">💬</div>
+          <div class="contact-info">
+            <span>WhatsApp / Telefone</span>
+            <strong id="display-student-phone">(11) 98765-4321</strong>
+          </div>
+        </a>
+
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <div class="contact-icon">💼</div>
+          <div class="contact-info">
+            <span>LinkedIn</span>
+            <strong id="display-student-linkedin">linkedin.com/in/alexandre-suporte</strong>
+          </div>
+        </a>
+
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <div class="contact-icon">🐙</div>
+          <div class="contact-info">
+            <span>GitHub Portfólio</span>
+            <strong id="display-student-github">github.com/alexandre-suporte</strong>
+          </div>
+        </a>
+      </div>
+
+      <div style="text-align:center; margin-bottom: 30px;">
+        <button class="btn-primary btn-print" style="margin: 0 auto;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          Salvar ou Imprimir Versão em PDF para Recrutadores
+        </button>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>Currículo Digital Cinematográfico • Operador de Suporte Técnico © 2026 • Desenvolvido com Inteligência Artificial em Todas as Etapas.</p>
+        <p style="margin-top:6px; font-size:0.78rem; color:#475569;">Conformidade total com a LGPD e diretrizes de privacidade de imagem e voz do edital.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       MODAL DINÂMICO DE EVIDÊNCIAS E DETALHES TÉCNICOS
+  ============================================================ -->
+  <div id="modal-overlay" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-container">
+      <button id="modal-close-btn" class="modal-close-btn" aria-label="Fechar Modal">✕</button>
+      <div id="modal-body-content"></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL 1: AUTENTICAÇÃO COM SENHA (1234) - ÁREA DO ALUNO
+  ============================================================ -->
+  <div id="admin-auth-modal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-container" style="max-width: 440px;">
+      <button id="admin-auth-close-btn" class="modal-close-btn" aria-label="Fechar">✕</button>
+      
+      <div class="auth-keypad-container">
+        <div class="auth-lock-icon">🔒</div>
+        <h3 style="font-size:1.35rem; margin-bottom:6px;">Área Restrita do Aluno</h3>
+        <p style="color:var(--text-muted); font-size:0.88rem;">
+          Digite a senha de 4 dígitos para habilitar a edição completa diretamente na página:
+        </p>
+
+        <div class="auth-pass-display-wrap">
+          <input type="password" id="admin-auth-pass" class="auth-pass-input" maxlength="4" placeholder="••••" autocomplete="off">
+          <div id="admin-auth-error" class="auth-error-msg"></div>
+        </div>
+
+        <div class="keypad-grid">
+          <button class="keypad-digit-btn" data-digit="1">1</button>
+          <button class="keypad-digit-btn" data-digit="2">2</button>
+          <button class="keypad-digit-btn" data-digit="3">3</button>
+          <button class="keypad-digit-btn" data-digit="4">4</button>
+          <button class="keypad-digit-btn" data-digit="5">5</button>
+          <button class="keypad-digit-btn" data-digit="6">6</button>
+          <button class="keypad-digit-btn" data-digit="7">7</button>
+          <button class="keypad-digit-btn" data-digit="8">8</button>
+          <button class="keypad-digit-btn" data-digit="9">9</button>
+          <button class="keypad-digit-btn" id="keypad-clear-btn" style="color:var(--accent-rose);">C</button>
+          <button class="keypad-digit-btn" data-digit="0">0</button>
+          <button class="keypad-digit-btn" id="admin-auth-submit-btn" style="color:var(--accent-emerald); font-weight:bold;">↵</button>
+        </div>
+
+        <div style="font-size:0.75rem; color:var(--text-dim); margin-top:12px;">
+          💡 Dica: Senha padrão configurada: <strong style="color:var(--accent-cyan);">1234</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       BARRA FLUTUANTE DE STATUS DO ADMINISTRADOR (MODO EDIÇÃO DIRETA)
+  ============================================================ -->
+  <div id="admin-floating-status-bar" class="admin-floating-status-bar">
+    <div class="status-tag">
+      <span class="status-dot"></span> EDIÇÃO COMPLETA ATIVA
+    </div>
+    <button type="button" id="floating-save-btn" class="btn-floating-action save">💾 Salvar Tudo</button>
+    <button type="button" id="floating-reset-btn" class="btn-floating-action">🔄 Restaurar Padrão</button>
+    <button type="button" id="floating-lock-btn" class="btn-floating-action lock">🔒 Bloquear / Sair</button>
+  </div>
+
+  <!-- Scripts Modulares -->
+  <script src="js/app.js"></script>
+  <script src="js/video-player.js"></script>
+  <script src="js/minigame.js"></script>
+  <script src="js/terminal.js"></script>
+  <script src="js/hardware-lab.js"></script>
+  <script src="js/subnet-calc.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
